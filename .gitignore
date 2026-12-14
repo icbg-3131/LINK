@@ -1,0 +1,24 @@
+experiment
+dist
+node_modules
+devAssets
+
+.DS_Store
+.idea
+
+# Local data, credentials and generated assets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*.zip
+*.tar.gz
+*.local
+.npmrc.local
+coverage/
+playwright-report/
+test-results/
+__MACOSX/

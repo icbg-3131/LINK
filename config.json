@@ -1,0 +1,10 @@
+{
+  "defaultHomeserver": 0,
+  "homeserverList": ["matrix.org"],
+  "allowCustomHomeservers": true,
+  "groupRoomId": "!X8bt8hkx7Ms7c60BlsRgibJcWsJ_VvveCHMOH2T25ig",
+  "hashRouter": {
+    "enabled": true,
+    "basename": "/"
+  }
+}
